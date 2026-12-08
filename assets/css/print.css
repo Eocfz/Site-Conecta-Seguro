@@ -1,0 +1,9 @@
+@page {margin:18mm}
+:root {font-size:10pt;color-scheme:light}
+body,main,.box,.banner {background:white;color:black}
+.mast,footer,.skip,#panel,#drawer,.reading,.share,.toc,.mobile-toc,.neighbors,.article~section,.enhanced,.sticky,.actions {display:none!important}
+.wrap,.article-body,.prose {width:auto;max-width:none}
+.columns {display:block}.section,.banner,.article {padding:.5rem 0}
+figure,.steps li,.sources li {break-inside:avoid}h1,h2,h3 {break-after:avoid}
+.article figure svg {height:9rem}.sources a::after {content:" (" attr(href) ")";font-size:9pt;overflow-wrap:anywhere}
+

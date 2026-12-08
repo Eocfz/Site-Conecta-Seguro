@@ -1,0 +1,86 @@
+{
+  "pages": {
+    "artigos": [
+      "BIBLIOTECA DE SEGURANÇA",
+      "Artigos para navegar <em>com confiança.</em>",
+      "Informação sem complicação, para proteger o que importa."
+    ],
+    "guia": [
+      "PASSO A PASSO",
+      "Ative a verificação em <em>duas etapas.</em>",
+      "Uma camada extra pode impedir que alguém entre na sua conta usando apenas sua senha."
+    ],
+    "sobre": [
+      "SOBRE O PROJETO",
+      "Conectar pessoas à <em>proteção digital.</em>",
+      "Um projeto escolar para tornar a segurança da informação mais próxima e útil para a comunidade."
+    ],
+    "transparencia": [
+      "TRANSPARÊNCIA",
+      "IA como apoio, com <em>responsabilidade.</em>",
+      "A equipe responde por tudo o que publica."
+    ],
+    "contato": [
+      "FALE COM A EQUIPE",
+      "Dúvidas também fazem parte do <em>aprendizado.</em>",
+      "Este projeto não coleta dados nem envia mensagens automaticamente."
+    ],
+    "criar": [
+      "ESPAÇO DA EQUIPE",
+      "Nova postagem, <em>nova conversa.</em>",
+      "Crie e exporte artigos no seu navegador. O conteúdo não é enviado para um servidor."
+    ]
+  },
+  "steps": [
+    [
+      "Abra o aplicativo ou site oficial",
+      "Digite o endereço você mesmo ou abra o aplicativo já instalado. Não use links recebidos em mensagens para chegar às configurações."
+    ],
+    [
+      "Entre nas configurações da conta",
+      "Procure a área chamada “Conta”, “Segurança” ou “Privacidade e segurança”."
+    ],
+    [
+      "Ative a verificação em duas etapas",
+      "Escolha um método oferecido pelo serviço. Um aplicativo autenticador ou uma chave de segurança costuma ser uma boa opção quando disponível."
+    ],
+    [
+      "Guarde os códigos de recuperação",
+      "Salve-os em um local privado e seguro, separado do aparelho. Eles podem ajudar se você perder acesso ao segundo método."
+    ],
+    [
+      "Revise os dispositivos conectados",
+      "Desconecte aparelhos que você não reconhece e nunca compartilhe códigos recebidos, mesmo que alguém diga ser do suporte."
+    ]
+  ],
+  "checks": [
+    "Ativei a segunda etapa nas contas importantes",
+    "Guardei meus códigos de recuperação",
+    "Sei que não devo compartilhar códigos"
+  ],
+  "alert": "O nome dos menus muda conforme o aplicativo. Procure por “Segurança”, “Privacidade” ou “Verificação em duas etapas” nas configurações oficiais da conta.",
+  "aside": [
+    "Mais segurança, em poucos minutos.",
+    "Comece pelo e-mail principal: ele costuma ser a porta de recuperação das outras contas."
+  ],
+  "about": [
+    "A cidade de Acopiara vive uma transformação digital: compras, serviços e conversas passam cada vez mais pelo celular. Junto com as facilidades, surgem golpes e dúvidas. O Conecta Seguro nasceu para compartilhar orientações confiáveis, com palavras simples e ações que cabem no cotidiano.",
+    "Nosso público inclui moradores, famílias, estudantes e pequenos comerciantes, com diferentes experiências com tecnologia. A missão é ajudar cada pessoa a reconhecer riscos e tomar decisões mais seguras na internet."
+  ],
+  "values": [
+    [
+      "Clareza",
+      "Explicamos termos sem complicar."
+    ],
+    [
+      "Prevenção",
+      "Prioridade a passos que qualquer pessoa pode aplicar."
+    ],
+    [
+      "Responsabilidade",
+      "Fontes consultáveis e revisão humana."
+    ]
+  ],
+  "team": "Este espaço foi criado como projeto avaliativo prático de segurança digital para a comunidade.",
+  "ai": "Ferramentas de IA foram usadas como apoio para organizar a estrutura do blog, sugerir formas de explicar os temas, revisar a clareza dos textos e auxiliar na criação da interface e das ilustrações vetoriais originais. Os rascunhos fornecidos pela equipe serviram de base para as pautas."
+}

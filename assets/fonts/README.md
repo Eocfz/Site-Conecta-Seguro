@@ -1,0 +1,1 @@
+Inclua montserrat-latin-wght-normal.woff2 (Montserrat Variable, normal, latin, pesos 400–800 ou mais) e a licença OFL.txt da mesma distribuição. O gerador detecta o arquivo, inclui o preload e ativa a fonte. Até então o site usa Arial. Distribuição: @fontsource-variable/montserrat, files/montserrat-latin-wght-normal.woff2 e LICENSE.

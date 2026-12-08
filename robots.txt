@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /SEU-REPOSITORIO/equipe/
+Sitemap: https://SEU-USUARIO.github.io/SEU-REPOSITORIO/sitemap.xml
